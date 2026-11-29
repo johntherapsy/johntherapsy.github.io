@@ -199,6 +199,18 @@ img { max-width: 100%; height: auto; }
   line-height: 1.6;
   color: var(--texte);
 }
+.intro__valeurs {
+  margin: 1.1rem 0 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(1rem, 2vw, 1.12rem);
+  line-height: 1.6;
+  color: var(--doux);
+}
+.intro__valeurs strong {
+  font-weight: 600;
+  color: var(--aube);
+}
 
 .pastilles {
   display: flex;
