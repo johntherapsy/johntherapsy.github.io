@@ -8,7 +8,7 @@ description: Qui écrit ce blog, et pourquoi.
 Je m'appelle John.
 
 
-Ce blog rassemble mes lectures, mes réflexions et ce que j'expérimente autour de trois sujets qui se répondent : la **psychologie**, pour mieux comprendre ce qui se passe en nous ; la **spiritualité**, pour ce qui donne du sens ; et le **bien-être**, pour ce qui aide au quotidien.
+Ce blog rassemble mes lectures, mes réflexions et ce que j'expérimente autour de quatre sujets qui se répondent : la **psychologie**, pour mieux comprendre ce qui se passe en nous ; la **spiritualité**, pour ce qui donne du sens ; le **bien-être**, pour ce qui aide au quotidien ; et l'**addiction**, pour en parler sans tabou et faire un peu de prévention, avec le regard de quelqu'un qui la connaît de l'intérieur.
 
 
 En ce qui concerne la **psychologie**, il faut que tu saches que j'ai eu, et j'ai encore un peu, mon lot de bagages, en tant que patient. J'ai toujours des psychothérapies diverses, traitant de mes troubles psy et addictions. Il y a de ça 10 ans maintenant que je suis suivi, et que je travaille sur moi et mes troubles. J'ai également pu analyser la façon dont les soignants exercent, ainsi que le parcours d'autres patients ayant des troubles psy/addicto divers.
