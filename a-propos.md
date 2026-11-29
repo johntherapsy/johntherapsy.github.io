@@ -19,6 +19,10 @@ Au niveau de la **spiritualité**, j'ai toujours eu de l'attrait pour cette dern
 
 A propos du Bien-Être, je trouve que c'est un des élements les plus importants. Se réveiller le matin, être en forme, avoir un objectif, faire quelque chose de bon pour nous. C'est indispensable. Chacun a sa baguette magique du bien-être, parfois il faut "l'entraîner". Une méditation n'est jamais transcendante au bout de la deuxième session. 
 
+## Me contacter
+
+Une question, un retour, ou juste envie de partager ton propre chemin ? Écris-moi à <a href="mailto:{{ site.email }}">{{ site.email }}</a>. Je lis chaque message, même si je ne peux pas toujours répondre tout de suite.
+
 ---
 
 Les articles sont partagés à titre informatif. Ils ne remplacent pas l'accompagnement d'un professionnel de santé. Si tu traverses une période difficile, parler à un médecin ou à un psychologue est une vraie ressource. En cas de détresse, d'idées noires ou suicidaires, le **3114** répond gratuitement, 24h/24 et 7j/7.
